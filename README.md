@@ -1,8 +1,8 @@
 # Draw It or Lose It: Software Design Document
 
-**Author:** Jesse Claar
-**Course:** CS 230, Operating Platforms
-**Deliverable:** [CS_230_Project_Software_Document_Project_3.docx](./CS_230_Project_Software_Document_Project_3.docx)
+- **Author:** Jesse Claar
+- **Course:** CS 230, Operating Platforms
+- **Deliverable:** [Software Design Document (.docx)](./CS%20230%20Project%20Software%20Document%20Project%203.docx)
 
 ## Project Summary
 
